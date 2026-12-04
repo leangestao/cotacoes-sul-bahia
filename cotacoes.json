@@ -1,12 +1,12 @@
 {
-  "atualizadoEm": "2026-12-04T15:23:09-03:00",
+  "atualizadoEm": "2026-12-04T17:23:09-03:00",
   "fontes": "Gado: Scot Consultoria e Cepea/Esalq (via Notícias Agrícolas). Cacau: precodocacau.com.br (Ibirapitanga; cidades do Sul da Bahia em cacau_cidades).",
   "cacau_cidades": {
     "data": "2026-12-04",
-    "hora": "15:00",
-    "bahia": 279.86,
-    "bahia_cert": 373.66,
-    "bahia_var": 3.84,
+    "hora": "17:00",
+    "bahia": 263.19,
+    "bahia_cert": 374.87,
+    "bahia_var": -2.34,
     "fonte": "https://precodocacau.com.br/cotacao/",
     "cidades": [
       {
@@ -16,13 +16,13 @@
       },
       {
         "nome": "Wenceslau Guimarães",
-        "conv": 279.86,
-        "var": 3.84
+        "conv": 263.19,
+        "var": -2.34
       },
       {
         "nome": "Ibirapitanga",
-        "conv": 279.86,
-        "var": 3.84
+        "conv": 263.19,
+        "var": -2.34
       },
       {
         "nome": "Itabuna",
@@ -36,8 +36,8 @@
       },
       {
         "nome": "Mutuípe",
-        "conv": 279.86,
-        "var": 3.84
+        "conv": 263.19,
+        "var": -2.34
       },
       {
         "nome": "Gandu",
@@ -46,28 +46,28 @@
       },
       {
         "nome": "Camamu",
-        "conv": 279.86,
-        "var": 3.84
+        "conv": 263.19,
+        "var": -2.34
       },
       {
         "nome": "Una",
-        "conv": 279.86,
-        "var": 3.84
+        "conv": 263.19,
+        "var": -2.34
       },
       {
         "nome": "Uruçuca",
-        "conv": 279.86,
-        "var": 3.84
+        "conv": 263.19,
+        "var": -2.34
       },
       {
         "nome": "Ituberá",
-        "conv": 279.86,
-        "var": 3.84
+        "conv": 263.19,
+        "var": -2.34
       },
       {
         "nome": "Valença",
-        "conv": 279.86,
-        "var": 3.84
+        "conv": 263.19,
+        "var": -2.34
       },
       {
         "nome": "Ipiaú",
@@ -76,13 +76,13 @@
       },
       {
         "nome": "Ubatã",
-        "conv": 279.86,
-        "var": 3.84
+        "conv": 263.19,
+        "var": -2.34
       },
       {
         "nome": "Canavieiras",
-        "conv": 279.86,
-        "var": 3.84
+        "conv": 263.19,
+        "var": -2.34
       },
       {
         "nome": "Eunápolis",
@@ -608,10 +608,10 @@
     },
     {
       "data": "2026-12-04",
-      "cacau_ba_conv": 279.86,
-      "cacau_ba_cert": 373.66,
-      "cacau_hora": "15:00",
-      "cacau_ny": 5463
+      "cacau_ba_conv": 263.19,
+      "cacau_ba_cert": 374.87,
+      "cacau_hora": "17:00",
+      "cacau_ny": 5459
     }
   ]
 }
