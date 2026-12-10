@@ -1,9 +1,9 @@
 {
-  "atualizadoEm": "2026-12-09T21:23:12-03:00",
+  "atualizadoEm": "2026-12-10T08:23:12-03:00",
   "fontes": "Gado: Scot Consultoria e Cepea/Esalq (via Notícias Agrícolas). Cacau: precodocacau.com.br (Ibirapitanga; cidades do Sul da Bahia em cacau_cidades).",
   "cacau_cidades": {
-    "data": "2026-12-09",
-    "hora": "21:00",
+    "data": "2026-12-10",
+    "hora": "07:00",
     "bahia": 229.78,
     "bahia_cert": 372,
     "bahia_var": -0.77,
@@ -637,6 +637,13 @@
       "cacau_ba_conv": 229.78,
       "cacau_ba_cert": 372,
       "cacau_hora": "21:00",
+      "cacau_ny": 5403
+    },
+    {
+      "data": "2026-12-10",
+      "cacau_ba_conv": 229.78,
+      "cacau_ba_cert": 372,
+      "cacau_hora": "07:00",
       "cacau_ny": 5403
     }
   ]
