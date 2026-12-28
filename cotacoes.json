@@ -1,12 +1,12 @@
 {
-  "atualizadoEm": "2026-12-28T15:23:14-03:00",
+  "atualizadoEm": "2026-12-28T17:23:14-03:00",
   "fontes": "Gado: Scot Consultoria e Cepea/Esalq (via Notícias Agrícolas). Cacau: precodocacau.com.br (Ibirapitanga; cidades do Sul da Bahia em cacau_cidades).",
   "cacau_cidades": {
     "data": "2026-12-28",
-    "hora": "15:00",
-    "bahia": 259.48,
-    "bahia_cert": 387.81,
-    "bahia_var": -1.33,
+    "hora": "17:00",
+    "bahia": 260.15,
+    "bahia_cert": 388.39,
+    "bahia_var": -1.08,
     "fonte": "https://precodocacau.com.br/cotacao/",
     "cidades": [
       {
@@ -16,13 +16,13 @@
       },
       {
         "nome": "Wenceslau Guimarães",
-        "conv": 259.48,
-        "var": -1.33
+        "conv": 260.15,
+        "var": -1.08
       },
       {
         "nome": "Ibirapitanga",
-        "conv": 259.48,
-        "var": -1.33
+        "conv": 260.15,
+        "var": -1.08
       },
       {
         "nome": "Itabuna",
@@ -36,8 +36,8 @@
       },
       {
         "nome": "Mutuípe",
-        "conv": 259.48,
-        "var": -1.33
+        "conv": 260.15,
+        "var": -1.08
       },
       {
         "nome": "Gandu",
@@ -46,28 +46,28 @@
       },
       {
         "nome": "Camamu",
-        "conv": 259.48,
-        "var": -1.33
+        "conv": 260.15,
+        "var": -1.08
       },
       {
         "nome": "Una",
-        "conv": 259.48,
-        "var": -1.33
+        "conv": 260.15,
+        "var": -1.08
       },
       {
         "nome": "Uruçuca",
-        "conv": 259.48,
-        "var": -1.33
+        "conv": 260.15,
+        "var": -1.08
       },
       {
         "nome": "Ituberá",
-        "conv": 259.48,
-        "var": -1.33
+        "conv": 260.15,
+        "var": -1.08
       },
       {
         "nome": "Valença",
-        "conv": 259.48,
-        "var": -1.33
+        "conv": 260.15,
+        "var": -1.08
       },
       {
         "nome": "Ipiaú",
@@ -76,18 +76,18 @@
       },
       {
         "nome": "Ubatã",
-        "conv": 259.48,
-        "var": -1.33
+        "conv": 260.15,
+        "var": -1.08
       },
       {
         "nome": "Canavieiras",
-        "conv": 259.48,
-        "var": -1.33
+        "conv": 260.15,
+        "var": -1.08
       },
       {
         "nome": "Eunápolis",
-        "conv": 259.48,
-        "var": -1.33
+        "conv": 260.15,
+        "var": -1.08
       },
       {
         "nome": "Itamaraju",
@@ -745,10 +745,10 @@
     },
     {
       "data": "2026-12-28",
-      "cacau_ba_conv": 259.48,
-      "cacau_ba_cert": 387.81,
-      "cacau_hora": "15:00",
-      "cacau_ny": 5636
+      "cacau_ba_conv": 260.15,
+      "cacau_ba_cert": 388.39,
+      "cacau_hora": "17:00",
+      "cacau_ny": 5647
     }
   ]
 }
